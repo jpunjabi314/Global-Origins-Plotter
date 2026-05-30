@@ -1,6 +1,12 @@
-# Tinas_Fans - Global Origins Plotter
+# Global Origins Plotter
 
 This document contains all of the details about our final project, Global Origins Plotter
+
+# Group:
+- Jatin Punjabi
+- Roxy Denenburg
+- Emmet Kralicek
+- Riho Kuroda
 
 # Prototype View
 <img width="1320" height="881" alt="Screenshot 2025-12-03 at 12 58 00 AM" src="https://github.com/user-attachments/assets/36c6e8f8-1970-43cc-b8e0-d37f9a620cc8" />
