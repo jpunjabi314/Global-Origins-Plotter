@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>877</width>
+    <height>546</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Global Origins Plotter</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Main Window Background - Very Light Blue */
+QMainWindow {
+   	background-color: #4287f5;
+   }
+
+/* Title Text - Dark Blue */
+QLabel {
+	color: #0D47A1; 
+}
+
+/* Dropdown Styling */
+QComboBox {
+	background-color: #FFFFFF;
+	color: #1565C0;
+	border: 1px solid #1565C0;
+	border-radius: 5px;
+	padding: 5px;
+	font-size: 14px;
+}
+
+QComboBox::drop-down {
+	border: 0px;
+}
+
+/* Launch Button - Vibrant Blue */
+QPushButton {
+	background-color: #1976D2; 
+	color: white;
+	border-radius: 5px;
+	padding: 10px 20px;
+	font-size: 15px;
+	font-weight: bold;
+}
+
+QPushButton:hover {
+	background-color: #1565C0;
+}
+
+QPushButton:pressed {
+	background-color: #0D47A1;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="spacing">
+     <number>20</number>
+    </property>
+    <property name="leftMargin">
+     <number>150</number>
+    </property>
+    <property name="topMargin">
+     <number>50</number>
+    </property>
+    <property name="rightMargin">
+     <number>150</number>
+    </property>
+    <property name="bottomMargin">
+     <number>50</number>
+    </property>
+    <item>
+     <widget class="QPushButton" name="btn_back">
+      <property name="text">
+       <string>BACK</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <spacer name="verticalSpacer_top">
+      <property name="orientation">
+       <enum>Qt::Orientation::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>40</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_title">
+      <property name="font">
+       <font>
+        <family>Segoe UI</family>
+        <pointsize>26</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>Welcome to Global Origins Plotter!</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="backgroundLabel">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_instruction">
+      <property name="font">
+       <font>
+        <pointsize>12</pointsize>
+       </font>
+      </property>
+      <property name="text">
+       <string>Select your data source:</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QComboBox" name="comboBox_source">
+      <property name="cursor">
+       <cursorShape>PointingHandCursor</cursorShape>
+      </property>
+      <item>
+       <property name="text">
+        <string>EC327 Class CSV</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>JSON Link</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Generate random dataset</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btn_launch">
+      <property name="cursor">
+       <cursorShape>PointingHandCursor</cursorShape>
+      </property>
+      <property name="text">
+       <string>LAUNCH</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btn_plot_region">
+      <property name="text">
+       <string>Add a new datapoint!</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QComboBox" name="comboBox_region">
+      <item>
+       <property name="text">
+        <string>US Northeast</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>US Southeast</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>US Midwest</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>US Southwest</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>US West</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Canada East</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Canada West</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Mexico North</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Caribbean</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Mexico Central</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>South America North</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>South America South</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>UK Ireland</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Iberia</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>France Benelux</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>DACH</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Nordics</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Eastern Europe</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Italy Malta</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Greece Cyprus</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Balkans</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>China</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Japan</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Korea</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>South Asia India</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Southeast Asia Mainland</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Middle East</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>North Africa</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>West Africa</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Australia</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item>
+     <spacer name="verticalSpacer_bottom">
+      <property name="orientation">
+       <enum>Qt::Orientation::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>40</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>877</width>
+     <height>37</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

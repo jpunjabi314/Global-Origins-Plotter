@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>map.qml</file>
+        <file>class_data_set.csv</file>
+        <file>Rotating_earth_animated_transparent.gif</file>
+        <file>sky.png</file>
+    </qresource>
+</RCC>
