@@ -2,7 +2,7 @@
 
 This document contains all of the details about our final project, Global Origins Plotter
 
-# Group:
+## Group:
 - Jatin Punjabi
 - Roxy Denenburg
 - Emmet Kralicek
